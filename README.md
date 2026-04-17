@@ -1,102 +1,119 @@
-🚦 AI Traffic Analyzer (Full Stack)
-AI-powered traffic analysis system using YOLOv8, FastAPI, and modern web technologies
 
-📌 Overview
-AI Traffic Analyzer is a full-stack application that detects, analyzes, and provides insights on traffic using computer vision and AI.
+# 🚦 AI Traffic Analyser
 
-It allows users to upload images or videos and automatically:
+## 📌 Overview
 
-Detect vehicles 🚗
-Count traffic density 📊
-Generate analytics 📈
-Store and retrieve results 📂
-🚀 Features
-🔍 Vehicle Detection using YOLOv8
-📊 Traffic Analysis Dashboard
-📁 Upload images & videos
-🧠 AI-based object recognition
-📈 Statistics & insights API
-🌐 Full-stack integration (Frontend + Backend)
-⚡ FastAPI backend for high performance
-🛠️ Tech Stack
-🔹 Backend
-Python
-FastAPI
-OpenCV
-YOLOv8 (Ultralytics)
-NumPy
-🔹 Frontend
-HTML / CSS / JavaScript
-(Optional: React / Next.js if used)
-🔹 Tools
-Git & GitHub
-Vercel (Frontend Deployment)
-Render (Backend Deployment)
-📂 Project Structure
-AI-Traffic-Analyser-Full-Stack/
+AI Traffic Analyser is an intelligent system designed to monitor and analyze traffic conditions using Artificial Intelligence.
+It helps in detecting vehicles, analyzing congestion, and improving traffic management in real-time.
+
+---
+
+## 🎯 Features
+
+* 🚗 Vehicle Detection using AI models
+* 📊 Traffic Density Analysis
+* ⏱️ Real-time Monitoring
+* 📈 Data Visualization
+* 🔄 Scalable and Efficient System
+
+---
+
+## 🏗️ Project Structure
+
+```
+AI-Traffic-Analyser/
 │
-├── backend/
-│   ├── main.py
-│   ├── routes/
-│   ├── models/
-│   └── utils/
+├── backend/          # Python backend (Flask / FastAPI)
+│   ├── app.py
+│   ├── requirements.txt
+│   └── ...
 │
-├── frontend/
-│   ├── index.html
-│   ├── scripts/
-│   └── styles/
+├── frontend/         # React frontend
+│   └── ...
 │
-├── uploads/
-├── results/
-├── .env
-├── requirements.txt
 └── README.md
-⚙️ Installation & Setup
-1️⃣ Clone the repository
-git clone https://github.com/deva18-ai/AI-Traffic-Analyser-Full-Stack.git
-cd AI-Traffic-Analyser-Full-Stack
-2️⃣ Backend Setup
+```
+
+---
+
+## ⚙️ Technologies Used
+
+* 🐍 Python
+* ⚛️ React.js
+* 🤖 OpenCV
+* 📊 Pandas
+* 🔗 REST APIs
+
+---
+
+## 🚀 Installation & Setup
+
+### 1️⃣ Clone the Repository
+
+```
+git clone https://github.com/Priyadharshika-MI/AI-Traffic-Analyser.git
+cd AI-Traffic-Analyser
+```
+
+---
+
+### 2️⃣ Backend Setup
+
+```
 cd backend
+python -m venv venv
+venv\Scripts\activate   # For Windows
 pip install -r requirements.txt
-Run the server:
+```
 
-uvicorn main:app --reload
-3️⃣ Frontend Setup
-Simply open:
+---
 
-frontend/index.html
-OR deploy using Vercel.
+### 3️⃣ Run Backend
 
-📡 API Endpoints
-Method	Endpoint	Description
-POST	/api/upload	Upload image/video
-POST	/api/analyze-traffic	Analyze traffic
-GET	/api/results	Get all results
-GET	/api/results/{id}	Get single result
-GET	/api/stats	Traffic statistics
-🧠 How It Works
-User uploads media 📤
-Backend processes using YOLOv8 🤖
-Vehicles are detected and counted 🚗
-Results stored and returned 📊
-Frontend displays analytics 📈
-🌍 Deployment
-Frontend:
-Deploy on Vercel
-Backend:
-Deploy on Render
-📸 Screenshots
-Add your UI screenshots here
+```
+python app.py
+```
 
-🤝 Contributing
-Contributions are welcome! Feel free to fork the repo and submit a pull request.
+---
 
-📄 License
-This project is licensed under the MIT License.
+### 4️⃣ Frontend Setup
 
-👨‍💻 Author
-Devavardhan Mohanraj
+```
+cd frontend
+npm install
+npm start
+```
 
-GitHub: https://github.com/deva18-ai
-⭐ Support
-If you like this project, give it a ⭐ on GitHub!
+---
+
+## 📊 How It Works
+
+1. Input traffic video or live feed
+2. AI model detects vehicles
+3. System calculates traffic density
+4. Displays results on dashboard
+
+---
+
+## 🌟 Future Enhancements
+
+* 🚦 Smart Traffic Signal Control
+* 📡 Live CCTV Integration
+* 🧠 Advanced Deep Learning Models
+* ☁️ Cloud Deployment
+
+---
+
+## 👩‍💻 Author
+
+**Priyadharshika M I**
+CSE Student | AI & Full Stack Developer
+
+---
+
+## 📜 License
+
+This project is open-source and available under the MIT License.
+
+---
+
